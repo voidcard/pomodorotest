@@ -1,0 +1,14 @@
+[
+  {
+    "id": "15da8b71-eb94-40fb-be52-4cce9265a663",
+    "title": "看完vibecoding的视频",
+    "description": "看完B站vibecoding视频，实践完成cursor+claude+git",
+    "priority": "medium",
+    "dueDate": "2026-05-06",
+    "estimatedPomodoros": 1,
+    "completedPomodoros": 0,
+    "isCompleted": false,
+    "createdAt": "2026-05-06T18:21:36.119274",
+    "order": 0
+  }
+]

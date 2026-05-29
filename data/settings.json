@@ -1,0 +1,14 @@
+{
+  "focusDuration": 25,
+  "shortBreakDuration": 5,
+  "longBreakDuration": 15,
+  "longBreakInterval": 4,
+  "allowPause": true,
+  "autoStartBreak": true,
+  "autoStartPomodoro": false,
+  "soundEnabled": true,
+  "notificationMode": "app",
+  "theme": "dark",
+  "confirmAbandon": true,
+  "minimizeToTray": false
+}
